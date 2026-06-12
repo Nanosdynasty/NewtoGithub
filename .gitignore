@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+
+node_modules/
+outputs/
+output/
+monthly_report_collector_output/
+
+*.zip
+*.pdf
+
+Power BI Output/
+Processed Data/

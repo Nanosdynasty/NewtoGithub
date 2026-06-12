@@ -1,0 +1,9 @@
+pandas>=2.0
+openpyxl>=3.1
+PyYAML>=6.0
+streamlit>=1.35
+requests>=2.31
+beautifulsoup4>=4.12
+pypdf>=4.2
+python-dateutil>=2.9
+tqdm>=4.66

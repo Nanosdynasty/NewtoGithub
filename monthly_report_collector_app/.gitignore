@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+output/
+monthly_report_collector_output/
+*.zip
+*.pdf
+.DS_Store
